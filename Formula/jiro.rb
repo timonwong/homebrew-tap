@@ -5,21 +5,21 @@ class Jiro < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/timonwong/jiro/releases/download/v0.15.0/jiro_v0.15.0_darwin_arm64"
-      sha256 "438633a18663e614695072c574460c5c1bc3d0c4161fe482779be325a4a5d7d2"
+      url "https://github.com/timonwong/jiro/releases/download/v0.15.1/jiro_v0.15.1_darwin_arm64"
+      sha256 "f33cf9b1d54a14b2c17e5dae06cd595e6b757b08cfaa5a462ce721374f6b03df"
     else
-      url "https://github.com/timonwong/jiro/releases/download/v0.15.0/jiro_v0.15.0_darwin_amd64"
-      sha256 "91a018992b1056ffc28ff1aa42ef8233a1b7a9fcce46714687815a66512a50bb"
+      url "https://github.com/timonwong/jiro/releases/download/v0.15.1/jiro_v0.15.1_darwin_amd64"
+      sha256 "112a16ec184a71bb16d253821b956561a42ccbdd0d74b55e1a6a03ec3dca20c0"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/timonwong/jiro/releases/download/v0.15.0/jiro_v0.15.0_linux_arm64"
-      sha256 "d9a54ae7fd5b8a3d3c995f853c843c0ecfd74a2e32848e6082c8f182968ef1fd"
+      url "https://github.com/timonwong/jiro/releases/download/v0.15.1/jiro_v0.15.1_linux_arm64"
+      sha256 "495acac8edfdd0172e77115a7fd8a2d7b64ed68c28d32de1934bef9b4a6ef0b6"
     else
-      url "https://github.com/timonwong/jiro/releases/download/v0.15.0/jiro_v0.15.0_linux_amd64"
-      sha256 "9e09f581e383dbec593d9c800babffa3fc35dbe4c557a245ccfc4ef809be07af"
+      url "https://github.com/timonwong/jiro/releases/download/v0.15.1/jiro_v0.15.1_linux_amd64"
+      sha256 "79c5a0a7c0cc51e96d9ca2a69f542dbf29e9e665ae9d73e39c11d164b9b347a3"
     end
   end
 
